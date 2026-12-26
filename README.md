@@ -1,8 +1,13 @@
-# Vraj Prajapati
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=2500&pause=2000&color=F4F4F5&vCenter=true&width=420&height=52&lines=Vraj+Prajapati" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=2500&pause=2000&color=18181B&vCenter=true&width=420&height=52&lines=Vraj+Prajapati" alt="Vraj Prajapati" />
+  </picture>
+</p>
 
 Backend Engineer & Computer Science Undergraduate at Nirma University focused on **distributed systems**, **scalable backend architecture**, and **practical Gen AI**. Vice President at [CSI Nirma University](https://www.csi-nirma.in/).
 
-[Portfolio](https://vrajprajapati6.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vraj-prajapati-47694832a) · [LeetCode](https://leetcode.com/u/VrajPrajapati/) · [Codeforces](https://codeforces.com/profile/Vraj_60) · [Email](mailto:vrajprajapati6004@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/vraj-prajapati-47694832a) · [LeetCode](https://leetcode.com/u/VrajPrajapati/) · [Codeforces](https://codeforces.com/profile/Vraj_60) · [Email](mailto:vrajprajapati6004@gmail.com)
 
 ---
 
@@ -120,3 +125,7 @@ const vraj = {
   <img height="155" src="https://github-readme-stats.vercel.app/api?username=VrajPrajapati6&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="VrajPrajapati6 GitHub Stats" />
   <img height="155" src="https://streak-stats.demolab.com?user=VrajPrajapati6&theme=github-dark-blue&hide_border=true&background=0d1117" alt="VrajPrajapati6 GitHub Streak" />
 </p>
+
+---
+
+<p align="center"><sub>Thanks for visiting.</sub></p>
