@@ -122,8 +122,7 @@ const vraj = {
 ### GitHub Activity
 
 <p align="left">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=VrajPrajapati6&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="VrajPrajapati6 GitHub Stats" />
-  <img height="155" src="https://streak-stats.demolab.com?user=VrajPrajapati6&theme=github-dark-blue&hide_border=true&background=0d1117" alt="VrajPrajapati6 GitHub Streak" />
+  <img height="155" src="https://github-stats-extended.vercel.app/api?username=VrajPrajapati6&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="VrajPrajapati6 GitHub Stats" />
 </p>
 
 ---
