@@ -115,7 +115,7 @@ const vraj = {
 - **Finalist** — Odoo Hackathon 2026 *(313th / 5,000+ teams)*
 - **6th Place** — Tech Sprint (GDG) · **Finalist** — Odoo-KSV Hackathon
 - **HackerRank** — 5-Star SQL & Advanced SQL Certified
-- **Academic** — CGPA **9.42/10**, Nirma Merit Scholar
+- **Academic** — CGPA **9.42/10**
 
 ---
 
