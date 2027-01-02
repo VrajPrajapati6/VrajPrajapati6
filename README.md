@@ -15,7 +15,7 @@ Backend Engineer & Computer Science Undergraduate at Nirma University focused on
 
 ```ts
 const vraj = {
-  role: "Backend & Distributed Systems Engineer (CS Undergrad)",
+  role: "Backend Engineer (CS Undergrad)",
   education: "B.Tech CSE, Nirma University (2024–2028) · CGPA 9.42/10",
   leadership: "Vice President, Computer Society of India (Nirma University)",
   focus: ["Backend Engineering", "Distributed Systems", "Gen AI (RAG / LangChain)"],
